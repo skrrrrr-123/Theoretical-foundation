@@ -1,0 +1,16 @@
+menu "Wi-Fi station example configuration"
+
+config ESP_WIFI_SSID
+    string "Wi-Fi SSID"
+    default "myssid"
+
+config ESP_WIFI_PASSWORD
+    string "Wi-Fi password"
+    default "mypassword"
+
+config ESP_WIFI_MAXIMUM_RETRY
+    int "Maximum reconnect attempts"
+    range 0 100
+    default 5
+
+endmenu

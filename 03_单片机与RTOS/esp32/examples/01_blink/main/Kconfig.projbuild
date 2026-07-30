@@ -1,0 +1,22 @@
+menu "Blink example configuration"
+
+config BLINK_GPIO
+    int "LED GPIO number"
+    range 0 48
+    default 2
+    help
+        Check the development board schematic before selecting this GPIO.
+
+config BLINK_ACTIVE_LEVEL
+    int "LED active level"
+    range 0 1
+    default 1
+    help
+        Select 1 for an active-high LED or 0 for an active-low LED.
+
+config BLINK_PERIOD_MS
+    int "Blink period in milliseconds"
+    range 50 60000
+    default 500
+
+endmenu

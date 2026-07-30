@@ -1,0 +1,13 @@
+menu "FreeRTOS pipeline configuration"
+
+config PIPELINE_SAMPLE_PERIOD_MS
+    int "Sample period in milliseconds"
+    range 10 60000
+    default 500
+
+config PIPELINE_QUEUE_LENGTH
+    int "Queue length"
+    range 1 100
+    default 8
+
+endmenu

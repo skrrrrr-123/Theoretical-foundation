@@ -1,0 +1,25 @@
+menu "I2C scanner configuration"
+
+config SCANNER_I2C_SDA_GPIO
+    int "I2C SDA GPIO"
+    range 0 48
+    default 21
+
+config SCANNER_I2C_SCL_GPIO
+    int "I2C SCL GPIO"
+    range 0 48
+    default 22
+
+config SCANNER_USE_INTERNAL_PULLUP
+    bool "Enable internal pull-ups"
+    default y
+    help
+        Internal pull-ups may be enough for a short low-speed test bus.
+        Proper external pull-up resistors are recommended for real hardware.
+
+config SCANNER_PERIOD_MS
+    int "Interval between scans in milliseconds"
+    range 1000 60000
+    default 5000
+
+endmenu

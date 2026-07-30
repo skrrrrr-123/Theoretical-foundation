@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(\\(Get-Content \"E:\\\\vscode-file\\\\mimopro\\\\补充\\\\01_内核原理\\\\内核同步机制与中断上下文.md\" | Measure-Object -Line\\).Lines)",
+      "PowerShell(\\(Get-Content \"E:\\\\vscode-file\\\\mimopro\\\\补充\\\\05_工程化与调试\\\\CMake与单元测试.md\" | Measure-Object -Line\\).Lines)",
+      "PowerShell(\\(Get-Content \"E:\\\\vscode-file\\\\mimopro\\\\补充\\\\08_通信协议补充\\\\RS485_ModbusRTU_MQTT.md\" | Measure-Object -Line\\).Lines)",
+      "PowerShell(\\(Get-Content \"E:\\\\vscode-file\\\\mimopro\\\\补充\\\\02_驱动进阶\\\\I2C_SPI设备驱动实战.md\" | Measure-Object -Line\\).Lines)",
+      "PowerShell(\\(Get-Content \"E:\\\\vscode-file\\\\mimopro\\\\补充\\\\03_系统编程进阶\\\\信号深度_daemon化_systemd集成.md\" | Measure-Object -Line\\).Lines)",
+      "PowerShell(\\(Get-Content \"E:\\\\vscode-file\\\\mimopro\\\\补充\\\\04_Cpp进阶\\\\内存序与无锁编程.md\" | Measure-Object -Line\\).Lines)",
+      "PowerShell(\\(Get-Content 'E:\\\\vscode-file\\\\mimopro\\\\补充\\\\05_工程化与调试\\\\调试实战_用户态与内核态.md' | Measure-Object -Line\\).Lines)",
+      "PowerShell(\\(Get-Content \"E:\\\\vscode-file\\\\mimopro\\\\补充\\\\04_Cpp进阶\\\\Cpp对象模型与虚函数表.md\" | Measure-Object -Line\\).Lines)",
+      "PowerShell(\\(Get-Content \"E:\\\\vscode-file\\\\mimopro\\\\补充\\\\07_底层与体系结构\\\\UBoot与设备树进阶.md\" | Measure-Object -Line\\).Lines; \\(Get-Content \"E:\\\\vscode-file\\\\mimopro\\\\补充\\\\07_底层与体系结构\\\\ARM体系结构.md\" | Measure-Object -Line\\).Lines)",
+      "PowerShell(\\(Get-Content \"E:\\\\vscode-file\\\\mimopro\\\\补充\\\\03_系统编程进阶\\\\epoll并发服务器与TCP分帧.md\" | Measure-Object -Line\\).Lines)",
+      "PowerShell(\\(Get-Content \"E:\\\\vscode-file\\\\mimopro\\\\补充\\\\07_底层与体系结构\\\\ARM体系结构.md\" | Measure-Object -Line\\).Lines)",
+      "PowerShell(\\(Get-Content \"E:\\\\vscode-file\\\\mimopro\\\\补充\\\\07_底层与体系结构\\\\ARM体系结构.md\" | Measure-Object -Line\\).Lines; \\(Get-Content \"E:\\\\vscode-file\\\\mimopro\\\\补充\\\\07_底层与体系结构\\\\UBoot与设备树进阶.md\" | Measure-Object -Line\\).Lines)",
+      "PowerShell($a = \\(Get-Content \"E:\\\\vscode-file\\\\mimopro\\\\补充\\\\07_底层与体系结构\\\\ARM体系结构.md\" | Measure-Object -Line\\).Lines; $b = \\(Get-Content \"E:\\\\vscode-file\\\\mimopro\\\\补充\\\\07_底层与体系结构\\\\UBoot与设备树进阶.md\" | Measure-Object -Line\\).Lines; \"ARM=$a UBoot=$b total=$\\($a+$b\\)\")",
+      "PowerShell($a = \\(Get-Content \"E:\\\\vscode-file\\\\mimopro\\\\补充\\\\07_底层与体系结构\\\\ARM体系结构.md\" | Measure-Object -Line\\).Lines; \"ARM=$a\"; Select-String -Path \"E:\\\\vscode-file\\\\mimopro\\\\补充\\\\07_底层与体系结构\\\\ARM体系结构.md\",\"E:\\\\vscode-file\\\\mimopro\\\\补充\\\\07_底层与体系结构\\\\UBoot与设备树进阶.md\" -Pattern '^## ' | ForEach-Object { \"$\\(Split-Path $_.Path -Leaf\\): $\\($_.Line\\)\" })"
+    ]
+  }
+}

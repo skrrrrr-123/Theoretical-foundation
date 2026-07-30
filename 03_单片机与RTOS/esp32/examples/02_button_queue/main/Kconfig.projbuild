@@ -1,0 +1,16 @@
+menu "Button example configuration"
+
+config BUTTON_GPIO
+    int "Button GPIO number"
+    range 0 48
+    default 18
+    help
+        The example enables the internal pull-up. Connect the button between
+        this GPIO and GND. Check the board schematic before changing the pin.
+
+config BUTTON_DEBOUNCE_MS
+    int "Debounce time in milliseconds"
+    range 5 500
+    default 30
+
+endmenu

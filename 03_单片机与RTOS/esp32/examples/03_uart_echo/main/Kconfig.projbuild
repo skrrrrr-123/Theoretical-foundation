@@ -1,0 +1,18 @@
+menu "UART echo example configuration"
+
+config ECHO_UART_TX_GPIO
+    int "UART1 TX GPIO"
+    range 0 48
+    default 17
+
+config ECHO_UART_RX_GPIO
+    int "UART1 RX GPIO"
+    range 0 48
+    default 16
+
+config ECHO_UART_BAUD_RATE
+    int "UART1 baud rate"
+    range 1200 3000000
+    default 115200
+
+endmenu

@@ -1,0 +1,8 @@
+# Per-example ESP-IDF generated files
+**/build/
+**/sdkconfig
+**/sdkconfig.old
+**/managed_components/
+
+# The Wi-Fi example stores development credentials in sdkconfig.
+# Commit reviewed sdkconfig.defaults files instead if reproducible overrides are needed.
