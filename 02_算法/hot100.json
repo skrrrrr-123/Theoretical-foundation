@@ -1,0 +1,692 @@
+{
+  "source": "https://leetcode.cn/studyplan/top-100-liked/",
+  "verified_at": "2026-09-08",
+  "language": "C++17",
+  "groups": [
+    {
+      "category": "哈希",
+      "questions": [
+        {
+          "slug": "two-sum",
+          "title": "两数之和",
+          "difficulty": "EASY",
+          "id": 1
+        },
+        {
+          "slug": "group-anagrams",
+          "title": "字母异位词分组",
+          "difficulty": "MEDIUM",
+          "id": 49
+        },
+        {
+          "slug": "longest-consecutive-sequence",
+          "title": "最长连续序列",
+          "difficulty": "MEDIUM",
+          "id": 128
+        }
+      ]
+    },
+    {
+      "category": "双指针",
+      "questions": [
+        {
+          "slug": "move-zeroes",
+          "title": "移动零",
+          "difficulty": "EASY",
+          "id": 283
+        },
+        {
+          "slug": "container-with-most-water",
+          "title": "盛最多水的容器",
+          "difficulty": "MEDIUM",
+          "id": 11
+        },
+        {
+          "slug": "3sum",
+          "title": "三数之和",
+          "difficulty": "MEDIUM",
+          "id": 15
+        },
+        {
+          "slug": "trapping-rain-water",
+          "title": "接雨水",
+          "difficulty": "HARD",
+          "id": 42
+        }
+      ]
+    },
+    {
+      "category": "滑动窗口",
+      "questions": [
+        {
+          "slug": "longest-substring-without-repeating-characters",
+          "title": "无重复字符的最长子串",
+          "difficulty": "MEDIUM",
+          "id": 3
+        },
+        {
+          "slug": "find-all-anagrams-in-a-string",
+          "title": "找到字符串中所有字母异位词",
+          "difficulty": "MEDIUM",
+          "id": 438
+        }
+      ]
+    },
+    {
+      "category": "子串",
+      "questions": [
+        {
+          "slug": "subarray-sum-equals-k",
+          "title": "和为 K 的子数组",
+          "difficulty": "MEDIUM",
+          "id": 560
+        },
+        {
+          "slug": "sliding-window-maximum",
+          "title": "滑动窗口最大值",
+          "difficulty": "HARD",
+          "id": 239
+        },
+        {
+          "slug": "minimum-window-substring",
+          "title": "最小覆盖子串",
+          "difficulty": "HARD",
+          "id": 76
+        }
+      ]
+    },
+    {
+      "category": "普通数组",
+      "questions": [
+        {
+          "slug": "maximum-subarray",
+          "title": "最大子数组和",
+          "difficulty": "MEDIUM",
+          "id": 53
+        },
+        {
+          "slug": "merge-intervals",
+          "title": "合并区间",
+          "difficulty": "MEDIUM",
+          "id": 56
+        },
+        {
+          "slug": "rotate-array",
+          "title": "轮转数组",
+          "difficulty": "MEDIUM",
+          "id": 189
+        },
+        {
+          "slug": "product-of-array-except-self",
+          "title": "除了自身以外数组的乘积",
+          "difficulty": "MEDIUM",
+          "id": 238
+        },
+        {
+          "slug": "first-missing-positive",
+          "title": "缺失的第一个正数",
+          "difficulty": "HARD",
+          "id": 41
+        }
+      ]
+    },
+    {
+      "category": "矩阵",
+      "questions": [
+        {
+          "slug": "set-matrix-zeroes",
+          "title": "矩阵置零",
+          "difficulty": "MEDIUM",
+          "id": 73
+        },
+        {
+          "slug": "spiral-matrix",
+          "title": "螺旋矩阵",
+          "difficulty": "MEDIUM",
+          "id": 54
+        },
+        {
+          "slug": "rotate-image",
+          "title": "旋转图像",
+          "difficulty": "MEDIUM",
+          "id": 48
+        },
+        {
+          "slug": "search-a-2d-matrix-ii",
+          "title": "搜索二维矩阵 II",
+          "difficulty": "MEDIUM",
+          "id": 240
+        }
+      ]
+    },
+    {
+      "category": "链表",
+      "questions": [
+        {
+          "slug": "intersection-of-two-linked-lists",
+          "title": "相交链表",
+          "difficulty": "EASY",
+          "id": 160
+        },
+        {
+          "slug": "reverse-linked-list",
+          "title": "反转链表",
+          "difficulty": "EASY",
+          "id": 206
+        },
+        {
+          "slug": "palindrome-linked-list",
+          "title": "回文链表",
+          "difficulty": "EASY",
+          "id": 234
+        },
+        {
+          "slug": "linked-list-cycle",
+          "title": "环形链表",
+          "difficulty": "EASY",
+          "id": 141
+        },
+        {
+          "slug": "linked-list-cycle-ii",
+          "title": "环形链表 II",
+          "difficulty": "MEDIUM",
+          "id": 142
+        },
+        {
+          "slug": "merge-two-sorted-lists",
+          "title": "合并两个有序链表",
+          "difficulty": "EASY",
+          "id": 21
+        },
+        {
+          "slug": "add-two-numbers",
+          "title": "两数相加",
+          "difficulty": "MEDIUM",
+          "id": 2
+        },
+        {
+          "slug": "remove-nth-node-from-end-of-list",
+          "title": "删除链表的倒数第 N 个结点",
+          "difficulty": "MEDIUM",
+          "id": 19
+        },
+        {
+          "slug": "swap-nodes-in-pairs",
+          "title": "两两交换链表中的节点",
+          "difficulty": "MEDIUM",
+          "id": 24
+        },
+        {
+          "slug": "reverse-nodes-in-k-group",
+          "title": "K 个一组翻转链表",
+          "difficulty": "HARD",
+          "id": 25
+        },
+        {
+          "slug": "copy-list-with-random-pointer",
+          "title": "随机链表的复制",
+          "difficulty": "MEDIUM",
+          "id": 138
+        },
+        {
+          "slug": "sort-list",
+          "title": "排序链表",
+          "difficulty": "MEDIUM",
+          "id": 148
+        },
+        {
+          "slug": "merge-k-sorted-lists",
+          "title": "合并 K 个升序链表",
+          "difficulty": "HARD",
+          "id": 23
+        },
+        {
+          "slug": "lru-cache",
+          "title": "LRU 缓存",
+          "difficulty": "MEDIUM",
+          "id": 146
+        }
+      ]
+    },
+    {
+      "category": "二叉树",
+      "questions": [
+        {
+          "slug": "binary-tree-inorder-traversal",
+          "title": "二叉树的中序遍历",
+          "difficulty": "EASY",
+          "id": 94
+        },
+        {
+          "slug": "maximum-depth-of-binary-tree",
+          "title": "二叉树的最大深度",
+          "difficulty": "EASY",
+          "id": 104
+        },
+        {
+          "slug": "invert-binary-tree",
+          "title": "翻转二叉树",
+          "difficulty": "EASY",
+          "id": 226
+        },
+        {
+          "slug": "symmetric-tree",
+          "title": "对称二叉树",
+          "difficulty": "EASY",
+          "id": 101
+        },
+        {
+          "slug": "diameter-of-binary-tree",
+          "title": "二叉树的直径",
+          "difficulty": "EASY",
+          "id": 543
+        },
+        {
+          "slug": "binary-tree-level-order-traversal",
+          "title": "二叉树的层序遍历",
+          "difficulty": "MEDIUM",
+          "id": 102
+        },
+        {
+          "slug": "convert-sorted-array-to-binary-search-tree",
+          "title": "将有序数组转换为二叉搜索树",
+          "difficulty": "EASY",
+          "id": 108
+        },
+        {
+          "slug": "validate-binary-search-tree",
+          "title": "验证二叉搜索树",
+          "difficulty": "MEDIUM",
+          "id": 98
+        },
+        {
+          "slug": "kth-smallest-element-in-a-bst",
+          "title": "二叉搜索树中第 K 小的元素",
+          "difficulty": "MEDIUM",
+          "id": 230
+        },
+        {
+          "slug": "binary-tree-right-side-view",
+          "title": "二叉树的右视图",
+          "difficulty": "MEDIUM",
+          "id": 199
+        },
+        {
+          "slug": "flatten-binary-tree-to-linked-list",
+          "title": "二叉树展开为链表",
+          "difficulty": "MEDIUM",
+          "id": 114
+        },
+        {
+          "slug": "construct-binary-tree-from-preorder-and-inorder-traversal",
+          "title": "从前序与中序遍历序列构造二叉树",
+          "difficulty": "MEDIUM",
+          "id": 105
+        },
+        {
+          "slug": "path-sum-iii",
+          "title": "路径总和 III",
+          "difficulty": "MEDIUM",
+          "id": 437
+        },
+        {
+          "slug": "lowest-common-ancestor-of-a-binary-tree",
+          "title": "二叉树的最近公共祖先",
+          "difficulty": "MEDIUM",
+          "id": 236
+        },
+        {
+          "slug": "binary-tree-maximum-path-sum",
+          "title": "二叉树中的最大路径和",
+          "difficulty": "HARD",
+          "id": 124
+        }
+      ]
+    },
+    {
+      "category": "图论",
+      "questions": [
+        {
+          "slug": "number-of-islands",
+          "title": "岛屿数量",
+          "difficulty": "MEDIUM",
+          "id": 200
+        },
+        {
+          "slug": "rotting-oranges",
+          "title": "腐烂的橘子",
+          "difficulty": "MEDIUM",
+          "id": 994
+        },
+        {
+          "slug": "course-schedule",
+          "title": "课程表",
+          "difficulty": "MEDIUM",
+          "id": 207
+        },
+        {
+          "slug": "implement-trie-prefix-tree",
+          "title": "实现 Trie (前缀树)",
+          "difficulty": "MEDIUM",
+          "id": 208
+        }
+      ]
+    },
+    {
+      "category": "回溯",
+      "questions": [
+        {
+          "slug": "permutations",
+          "title": "全排列",
+          "difficulty": "MEDIUM",
+          "id": 46
+        },
+        {
+          "slug": "subsets",
+          "title": "子集",
+          "difficulty": "MEDIUM",
+          "id": 78
+        },
+        {
+          "slug": "letter-combinations-of-a-phone-number",
+          "title": "电话号码的字母组合",
+          "difficulty": "MEDIUM",
+          "id": 17
+        },
+        {
+          "slug": "combination-sum",
+          "title": "组合总和",
+          "difficulty": "MEDIUM",
+          "id": 39
+        },
+        {
+          "slug": "generate-parentheses",
+          "title": "括号生成",
+          "difficulty": "MEDIUM",
+          "id": 22
+        },
+        {
+          "slug": "word-search",
+          "title": "单词搜索",
+          "difficulty": "MEDIUM",
+          "id": 79
+        },
+        {
+          "slug": "palindrome-partitioning",
+          "title": "分割回文串",
+          "difficulty": "MEDIUM",
+          "id": 131
+        },
+        {
+          "slug": "n-queens",
+          "title": "N 皇后",
+          "difficulty": "HARD",
+          "id": 51
+        }
+      ]
+    },
+    {
+      "category": "二分查找",
+      "questions": [
+        {
+          "slug": "search-insert-position",
+          "title": "搜索插入位置",
+          "difficulty": "EASY",
+          "id": 35
+        },
+        {
+          "slug": "search-a-2d-matrix",
+          "title": "搜索二维矩阵",
+          "difficulty": "MEDIUM",
+          "id": 74
+        },
+        {
+          "slug": "find-first-and-last-position-of-element-in-sorted-array",
+          "title": "在排序数组中查找元素的第一个和最后一个位置",
+          "difficulty": "MEDIUM",
+          "id": 34
+        },
+        {
+          "slug": "search-in-rotated-sorted-array",
+          "title": "搜索旋转排序数组",
+          "difficulty": "MEDIUM",
+          "id": 33
+        },
+        {
+          "slug": "find-minimum-in-rotated-sorted-array",
+          "title": "寻找旋转排序数组中的最小值",
+          "difficulty": "MEDIUM",
+          "id": 153
+        },
+        {
+          "slug": "median-of-two-sorted-arrays",
+          "title": "寻找两个正序数组的中位数",
+          "difficulty": "HARD",
+          "id": 4
+        }
+      ]
+    },
+    {
+      "category": "栈",
+      "questions": [
+        {
+          "slug": "valid-parentheses",
+          "title": "有效的括号",
+          "difficulty": "EASY",
+          "id": 20
+        },
+        {
+          "slug": "min-stack",
+          "title": "最小栈",
+          "difficulty": "MEDIUM",
+          "id": 155
+        },
+        {
+          "slug": "decode-string",
+          "title": "字符串解码",
+          "difficulty": "MEDIUM",
+          "id": 394
+        },
+        {
+          "slug": "daily-temperatures",
+          "title": "每日温度",
+          "difficulty": "MEDIUM",
+          "id": 739
+        },
+        {
+          "slug": "largest-rectangle-in-histogram",
+          "title": "柱状图中最大的矩形",
+          "difficulty": "HARD",
+          "id": 84
+        }
+      ]
+    },
+    {
+      "category": "堆",
+      "questions": [
+        {
+          "slug": "kth-largest-element-in-an-array",
+          "title": "数组中的第K个最大元素",
+          "difficulty": "MEDIUM",
+          "id": 215
+        },
+        {
+          "slug": "top-k-frequent-elements",
+          "title": "前 K 个高频元素",
+          "difficulty": "MEDIUM",
+          "id": 347
+        },
+        {
+          "slug": "find-median-from-data-stream",
+          "title": "数据流的中位数",
+          "difficulty": "HARD",
+          "id": 295
+        }
+      ]
+    },
+    {
+      "category": "贪心算法",
+      "questions": [
+        {
+          "slug": "best-time-to-buy-and-sell-stock",
+          "title": "买卖股票的最佳时机",
+          "difficulty": "EASY",
+          "id": 121
+        },
+        {
+          "slug": "jump-game",
+          "title": "跳跃游戏",
+          "difficulty": "MEDIUM",
+          "id": 55
+        },
+        {
+          "slug": "jump-game-ii",
+          "title": "跳跃游戏 II",
+          "difficulty": "MEDIUM",
+          "id": 45
+        },
+        {
+          "slug": "partition-labels",
+          "title": "划分字母区间",
+          "difficulty": "MEDIUM",
+          "id": 763
+        }
+      ]
+    },
+    {
+      "category": "动态规划",
+      "questions": [
+        {
+          "slug": "climbing-stairs",
+          "title": "爬楼梯",
+          "difficulty": "EASY",
+          "id": 70
+        },
+        {
+          "slug": "pascals-triangle",
+          "title": "杨辉三角",
+          "difficulty": "EASY",
+          "id": 118
+        },
+        {
+          "slug": "house-robber",
+          "title": "打家劫舍",
+          "difficulty": "MEDIUM",
+          "id": 198
+        },
+        {
+          "slug": "perfect-squares",
+          "title": "完全平方数",
+          "difficulty": "MEDIUM",
+          "id": 279
+        },
+        {
+          "slug": "coin-change",
+          "title": "零钱兑换",
+          "difficulty": "MEDIUM",
+          "id": 322
+        },
+        {
+          "slug": "word-break",
+          "title": "单词拆分",
+          "difficulty": "MEDIUM",
+          "id": 139
+        },
+        {
+          "slug": "longest-increasing-subsequence",
+          "title": "最长递增子序列",
+          "difficulty": "MEDIUM",
+          "id": 300
+        },
+        {
+          "slug": "maximum-product-subarray",
+          "title": "乘积最大子数组",
+          "difficulty": "MEDIUM",
+          "id": 152
+        },
+        {
+          "slug": "partition-equal-subset-sum",
+          "title": "分割等和子集",
+          "difficulty": "MEDIUM",
+          "id": 416
+        },
+        {
+          "slug": "longest-valid-parentheses",
+          "title": "最长有效括号",
+          "difficulty": "HARD",
+          "id": 32
+        }
+      ]
+    },
+    {
+      "category": "多维动态规划",
+      "questions": [
+        {
+          "slug": "unique-paths",
+          "title": "不同路径",
+          "difficulty": "MEDIUM",
+          "id": 62
+        },
+        {
+          "slug": "minimum-path-sum",
+          "title": "最小路径和",
+          "difficulty": "MEDIUM",
+          "id": 64
+        },
+        {
+          "slug": "longest-palindromic-substring",
+          "title": "最长回文子串",
+          "difficulty": "MEDIUM",
+          "id": 5
+        },
+        {
+          "slug": "longest-common-subsequence",
+          "title": "最长公共子序列",
+          "difficulty": "MEDIUM",
+          "id": 1143
+        },
+        {
+          "slug": "edit-distance",
+          "title": "编辑距离",
+          "difficulty": "MEDIUM",
+          "id": 72
+        }
+      ]
+    },
+    {
+      "category": "技巧",
+      "questions": [
+        {
+          "slug": "single-number",
+          "title": "只出现一次的数字",
+          "difficulty": "EASY",
+          "id": 136
+        },
+        {
+          "slug": "majority-element",
+          "title": "多数元素",
+          "difficulty": "EASY",
+          "id": 169
+        },
+        {
+          "slug": "sort-colors",
+          "title": "颜色分类",
+          "difficulty": "MEDIUM",
+          "id": 75
+        },
+        {
+          "slug": "next-permutation",
+          "title": "下一个排列",
+          "difficulty": "MEDIUM",
+          "id": 31
+        },
+        {
+          "slug": "find-the-duplicate-number",
+          "title": "寻找重复数",
+          "difficulty": "MEDIUM",
+          "id": 287
+        }
+      ]
+    }
+  ]
+}
